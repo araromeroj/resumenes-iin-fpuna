@@ -4,12 +4,12 @@ En un examen final se evaluan todos los temas desarrollados:
 - [x] Movimiento críticamente amortiguado
 - [x] Movimiento sobre amortiguado
 - [x] Movimiento forzado
-- [ ] Función de onda
-- [ ] Ondas en cuerdas
-- [ ] Ondas de sonido, intensidad de ondas sonoras
+- [x] Función de onda
+- [x] Ondas en cuerdas
+- [x] Ondas de sonido, intensidad de ondas sonoras
 - [x] Nivel sonoro
 - [x] Efecto Doppler
-- [ ] Función de onda en ondas electromagnéticas
-- [ ] Vector de Poynting
-- [ ] Intensidad de ondas electromagnéticas
-- [ ] Presión de radiación
+- [x] Función de onda en ondas electromagnéticas
+- [x] Vector de Poynting
+- [x] Intensidad de ondas electromagnéticas
+- [x] Presión de radiación
