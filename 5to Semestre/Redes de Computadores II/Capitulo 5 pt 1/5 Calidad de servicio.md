@@ -3,7 +3,7 @@ La **Calidad de Servicio (QoS)** se define como un conjunto de mecanismos y téc
 Las necesidades de cada **flujo** (tráfico de un origen a un destino específico) se miden mediante cuatro parámetros fundamentales,:
 - **Ancho de banda:** La capacidad de transmisión necesaria para el flujo,.
 - **Retardo (Latencia):** El tiempo que tardan los paquetes en atravesar la red desde el origen al destino,.
-- **Variación del retardo (****Jitter****):** La desviación estándar en los tiempos de llegada de los paquetes; es crítica para aplicaciones de audio y video,.
+- **Variación del retardo (Jitter):** La desviación estándar en los tiempos de llegada de los paquetes; es crítica para aplicaciones de audio y video,.
 - **Pérdida de paquetes:** La tasa de paquetes que no llegan a su destino, lo cual puede degradar severamente el rendimiento,.
 # Aspectos para su implementación
 Para garantizar la calidad de servicio, la red debe abordar cuatro retos técnicos,:
